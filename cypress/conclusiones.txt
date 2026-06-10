@@ -1,0 +1,18 @@
+HALLAZGOS
+
+Durante el desarrollo y ejecución de la automatización E2E sobre la plataforma Demoblaze se identificaron los siguientes hallazgos:
+
+- El flujo principal de compra puede ejecutarse satisfactoriamente desde la selección de productos hasta la confirmación de la orden.
+- La aplicación permite agregar múltiples productos al carrito y visualizarlos correctamente antes de realizar la compra.
+- El formulario de compra procesa adecuadamente la información ingresada y genera una confirmación al finalizar la transacción.
+- Se observó la presencia de elementos dinámicos como alertas y tiempos de carga que deben ser considerados durante la automatización para garantizar la estabilidad de las pruebas.
+- La implementación mediante Cypress permitió una ejecución consistente y una validación efectiva de los resultados esperados.
+
+CONCLUSIONES
+
+- Se logró automatizar exitosamente el flujo End-to-End solicitado, cubriendo las funcionalidades principales del proceso de compra en la aplicación Demoblaze.
+- La utilización del patrón Page Object Model (POM) permitió una mejor organización del código, facilitando su mantenimiento, reutilización y escalabilidad.
+- La externalización de los datos de prueba mediante fixtures contribuyó a una solución más flexible y fácil de administrar.
+- Cypress demostró ser una herramienta adecuada para la automatización de pruebas funcionales E2E gracias a su facilidad de implementación, capacidad de depuración y estabilidad durante la ejecución.
+- La solución desarrollada puede servir como base para la incorporación de nuevos escenarios de prueba y su integración futura en procesos de Integración Continua (CI/CD).
+- El ejercicio permitió aplicar buenas prácticas de automatización y validar de manera efectiva un flujo crítico de negocio desde la perspectiva del usuario final.
