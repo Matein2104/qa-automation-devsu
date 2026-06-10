@@ -1,6 +1,6 @@
-import HomePage from '../../Pages/HomePage'
-import CartPage from '../../Pages/CartPage'
-import PurchasePage from '../../Pages/PurchasePage'
+import HomePage from '../Pages/HomePage'
+import CartPage from '../Pages/CartPage'
+import PurchasePage from '../Pages/PurchasePage'
 
 describe('Demoblaze Purchase Flow', () => {
 

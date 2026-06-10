@@ -1,18 +1,45 @@
-HALLAZGOS
+CONCLUSIONES Y HALLAZGOS
 
-Durante el desarrollo y ejecución de la automatización E2E sobre la plataforma Demoblaze se identificaron los siguientes hallazgos:
+EJERCICIO 1 – AUTOMATIZACIÓN E2E WEB (DEMOBLAZE)
 
-- El flujo principal de compra puede ejecutarse satisfactoriamente desde la selección de productos hasta la confirmación de la orden.
-- La aplicación permite agregar múltiples productos al carrito y visualizarlos correctamente antes de realizar la compra.
-- El formulario de compra procesa adecuadamente la información ingresada y genera una confirmación al finalizar la transacción.
-- Se observó la presencia de elementos dinámicos como alertas y tiempos de carga que deben ser considerados durante la automatización para garantizar la estabilidad de las pruebas.
-- La implementación mediante Cypress permitió una ejecución consistente y una validación efectiva de los resultados esperados.
+Durante la ejecución de la prueba End-to-End se automatizó el flujo completo de compra en la plataforma Demoblaze utilizando Cypress como herramienta de automatización.
+La implementación se realizó siguiendo el patrón de diseño Page Object Model (POM), permitiendo una mejor organización del código, reutilización de componentes y facilidad de mantenimiento.
 
-CONCLUSIONES
+El flujo automatizado incluyó la selección de productos, validación de su incorporación al carrito de compras, diligenciamiento del formulario de compra y confirmación exitosa de la transacción.
+Las validaciones implementadas permitieron comprobar el correcto funcionamiento del proceso desde la perspectiva del usuario final.
 
-- Se logró automatizar exitosamente el flujo End-to-End solicitado, cubriendo las funcionalidades principales del proceso de compra en la aplicación Demoblaze.
-- La utilización del patrón Page Object Model (POM) permitió una mejor organización del código, facilitando su mantenimiento, reutilización y escalabilidad.
-- La externalización de los datos de prueba mediante fixtures contribuyó a una solución más flexible y fácil de administrar.
-- Cypress demostró ser una herramienta adecuada para la automatización de pruebas funcionales E2E gracias a su facilidad de implementación, capacidad de depuración y estabilidad durante la ejecución.
-- La solución desarrollada puede servir como base para la incorporación de nuevos escenarios de prueba y su integración futura en procesos de Integración Continua (CI/CD).
-- El ejercicio permitió aplicar buenas prácticas de automatización y validar de manera efectiva un flujo crítico de negocio desde la perspectiva del usuario final.
+Hallazgos:
+
+* El flujo principal de compra se ejecutó correctamente sin presentar errores funcionales.
+* La aplicación permite agregar múltiples productos al carrito y completar la compra satisfactoriamente.
+* La confirmación de compra es mostrada correctamente al finalizar el proceso.
+* La implementación mediante Page Object Model favorece la escalabilidad y mantenibilidad de las pruebas.
+
+Conclusión:
+La automatización E2E permitió validar exitosamente el proceso de compra de la aplicación, confirmando que las funcionalidades evaluadas cumplen con el comportamiento esperado para el usuario final.
+
+EJERCICIO 2 – PRUEBAS DE API (SIGNUP Y LOGIN)
+
+Se realizaron pruebas sobre los servicios REST de Signup y Login proporcionados por Demoblaze utilizando Cypress como herramienta de validación de API. El objetivo fue verificar tanto escenarios exitosos como escenarios negativos, validando las respuestas entregadas por el servicio.
+
+Casos ejecutados:
+
+1. Creación exitosa de un nuevo usuario.
+2. Intento de creación de un usuario previamente registrado.
+3. Inicio de sesión con credenciales válidas.
+4. Inicio de sesión con credenciales inválidas.
+
+Hallazgos:
+
+* El servicio Signup permite registrar correctamente nuevos usuarios cuando no existen previamente en el sistema.
+* El servicio responde adecuadamente al intentar registrar usuarios ya existentes, devolviendo el mensaje de error correspondiente.
+* El servicio Login genera correctamente el token de autenticación cuando las credenciales son válidas.
+* El servicio Login valida adecuadamente credenciales incorrectas y retorna el mensaje de error esperado.
+* Las respuestas HTTP obtenidas fueron consistentes con el comportamiento funcional esperado de los servicios.
+
+Conclusión:
+Las pruebas ejecutadas permitieron validar satisfactoriamente el funcionamiento de los servicios de autenticación expuestos por la API de Demoblaze. Tanto los escenarios positivos como negativos respondieron de acuerdo con las reglas de negocio esperadas, evidenciando un comportamiento estable y consistente de los endpoints evaluados.
+
+CONCLUSIÓN GENERAL
+
+Las pruebas implementadas permitieron validar tanto la capa de interfaz de usuario como la capa de servicios de la aplicación. Los resultados obtenidos fueron satisfactorios y demostraron el correcto funcionamiento de los flujos evaluados. La solución desarrollada utiliza buenas prácticas de automatización, organización de código y validación de resultados, proporcionando una base sólida para futuras ampliaciones y mantenimiento de las pruebas.

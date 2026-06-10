@@ -1,0 +1,16 @@
+{
+  "newUser": {
+    "username": "mateo_auto_12345",
+    "password": "Password123"
+  },
+
+  "existingUser": {
+    "username": "test",
+    "password": "test"
+  },
+
+  "invalidUser": {
+    "username": "usuario_invalido",
+    "password": "123456"
+  }
+}
